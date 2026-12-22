@@ -2,7 +2,7 @@
 
 <img src="./assets/img/working-on-laptop.jpg" alt="Thomas working on a laptop" width="100%" />
 
-# Hi, I'm Thomas — aka [GroovyHooked][linkedin] 👋
+# Hi, I'm Thomas - aka [GroovyHooked][linkedin] 👋
 
 **Web Development · Digital Marketing & Technical SEO · AI Automation**  
 Fast websites, polished brand presence, and practical automations for businesses & product-driven teams.  
@@ -18,13 +18,12 @@ Fast websites, polished brand presence, and practical automations for businesses
 
 ---
 
-
 ### What I Do
 
-- ⚡ **Web Development, PWA & Performance** — Fast, maintainable interfaces built with modern JavaScript, React, and Next.js
-- 📈 **Technical SEO, Content & Digital Marketing** — Search-ready architecture, clear positioning, and conversion-focused UX
-- 🤖 **Custom AI & Workflow Automation** — Pragmatic automations that save time and streamline day-to-day operations
-- 🏄‍♂️ **Outside of code** — Kitesurfing enthusiast & MMA fan 🥊
+- ⚡ **Web Development, PWA & Performance** - Fast, maintainable interfaces built with modern JavaScript, React, and Next.js
+- 📈 **Technical SEO, Content & Digital Marketing** - Search-ready architecture, clear positioning, and conversion-focused UX
+- 🤖 **Custom AI & Workflow Automation** - Pragmatic automations that save time and streamline day-to-day operations
+- 🏄‍♂️ **Outside of code** - Kitesurfing enthusiast & MMA fan 🥊
 
 ---
 
@@ -85,7 +84,7 @@ Fast websites, polished brand presence, and practical automations for businesses
 </details>
 
 <details>
-  <summary><b>Coding soundtrack — Deezer Playlist 🎧</b></summary>
+  <summary><b>Coding soundtrack - Deezer Playlist 🎧</b></summary>
   <br />
   <a href="https://deezer.page.link/mMt6AzNRooc1NyXq5" target="_blank">
     <img src="https://i.etsystatic.com/21877275/r/il/279334/6722623830/il_570xN.6722623830_qngg.jpg" alt="GroovyHooked Deezer Playlist" width="260" />
