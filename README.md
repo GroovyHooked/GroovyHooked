@@ -68,12 +68,13 @@ Fast websites, polished brand presence, and practical automations for businesses
 
 <div align="center">
   <a href="https://github.com/GroovyHooked">
-    <img src="./github-stats.svg" alt="GroovyHooked's GitHub Stats" width="48%" />
+    <img src="github-readme-stats-rouge-kappa-81.vercel.app/api?username=GroovyHooked&show_icons=true&hide_border=true&theme=tokyonight" alt="GroovyHooked's GitHub Stats" height="165" />
   </a>
   <a href="https://github.com/GroovyHooked">
-    <img src="./github-langs.svg" alt="GroovyHooked's Top Languages" width="48%" />
+    <img src="github-readme-stats-rouge-kappa-81.vercel.app/api/top-langs/?username=GroovyHooked&layout=compact&hide_border=true&theme=tokyonight" alt="GroovyHooked's Top Languages" height="165" />
   </a>
 </div>
+
 
 
 
