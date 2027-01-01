@@ -68,9 +68,13 @@ Fast websites, polished brand presence, and practical automations for businesses
 
 <div align="center">
   <a href="https://github.com/GroovyHooked">
-    <img src="./github-metrics.svg" alt="GroovyHooked's GitHub Stats" />
+    <img src="./github-stats.svg" alt="GroovyHooked's GitHub Stats" width="48%" />
+  </a>
+  <a href="https://github.com/GroovyHooked">
+    <img src="./github-langs.svg" alt="GroovyHooked's Top Languages" width="48%" />
   </a>
 </div>
+
 
 
 ---
