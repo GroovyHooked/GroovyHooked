@@ -98,7 +98,7 @@ Fast websites, polished brand presence, and practical automations for businesses
 
 <div align="center">
   <sub>Updated: <!-- display date -->
-January 1, 2027​​
+January 2, 2027​​​
 <!-- display date end --></sub>
 </div>
 
